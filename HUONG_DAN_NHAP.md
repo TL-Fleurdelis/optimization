@@ -7,7 +7,7 @@ Khi chạy chương trình, trước mỗi ô nhập cũng có khung `┌─ BƯ
 
 ## 0. Quy tắc chung (áp dụng cho mọi bài)
 
-**Chạy chương trình:** mở terminal trong thư mục `btl`, gõ `python3 baiXX_....py`, rồi chọn `2` (Nhập dữ liệu bài toán mới).
+**Chạy chương trình:** mở terminal trong thư mục `optimization`, gõ `python3 baiXX_....py`, rồi chọn `2` (Nhập dữ liệu bài toán mới).
 
 | Việc cần làm | Cách gõ |
 |---|---|
