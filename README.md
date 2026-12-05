@@ -1,4 +1,4 @@
-# Bài tập lớn Tối ưu hóa: chương trình Python
+<img width="1890" height="972" alt="image" src="https://github.com/user-attachments/assets/0b21c0c3-be8d-41f6-a1b2-9fd1a5628459" /># Bài tập lớn Tối ưu hóa: chương trình Python
 
 Mỗi chủ đề có yêu cầu viết chương trình nằm trong một file riêng. Mỗi file có hai chế độ: chạy ví dụ mẫu trong slide, hoặc nhập dữ liệu bài toán mới từ bàn phím.
 Mỗi file gồm:
@@ -14,7 +14,7 @@ Mỗi file gồm:
 pip install numpy sympy streamlit matplotlib
 #  Ubuntu báo "externally-managed-environment" thì dùng:
 #  pip install --break-system-packages numpy sympy streamlit matplotlib
-cd "đường/dẫn/tới/btl"
+cd "đường/dẫn/tới/optimization"
 streamlit run app.py
 ```
 
