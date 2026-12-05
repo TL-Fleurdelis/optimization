@@ -130,3 +130,5 @@ Chủ đề 15 đề chỉ yêu cầu trình bày; file `bai15` được làm th
 - **Bài 17:** hệ (4.2.6) được giải trực tiếp dưới dạng ma trận KKT. Kết quả trùng với công thức (4.2.7), nhưng vẫn chạy được khi ∇²F_τ suy biến (xảy ra ở bài toán tăng cường tìm điểm chấp nhận được chặt).
 - **Tìm kiếm theo tia argmin:** bài 8, 9, 10, 12 dùng lát cắt vàng (Bài 7). Bài 16, 17 dùng chia đôi trên φ'(t), vì cách này chính xác hơn khi hàm có log.
 - **Lỗi đánh máy trong slide Beale, bước lặp 2:** tỷ số đúng là 798/397, slide ghi 798/387.
+## Website deploy Bài tập lớn
+https://optimizationmta.streamlit.app
