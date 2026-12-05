@@ -41,7 +41,7 @@ Ngoài giao diện, các file `baiXX_*.py` vẫn chạy được trên terminal 
 
 ```bash
 pip install numpy sympy
-cd "đường/dẫn/tới/btl"
+cd "đường/dẫn/tới/optimization"
 python3 bai01_don_hinh.py
 ```
 
